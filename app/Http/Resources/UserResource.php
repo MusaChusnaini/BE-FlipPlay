@@ -10,10 +10,10 @@ class UserResource extends JsonResource
     public function toArray(Request $request): array
     {
         return [
-            'id'          => $this->id,
-            'name'        => $this->name,
-            'email'       => $this->email,
-            'collections' => MediaResource::collection($this->whenLoaded('media')),
+            'id'         => $this->id,
+            'username'   => $this->username,
+            'email'      => $this->email,
+            'collection' => MediaResource::collection($this->whenLoaded('media')),
         ];
     }
 }
